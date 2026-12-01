@@ -5,3 +5,6 @@ source/**/*.pyo
 source/logs/
 packaging/linux/dist/
 .superpowers/
+
+# Contatore degli ID creato dall'app nella cartella dati
+.id-sequences.sqlite3

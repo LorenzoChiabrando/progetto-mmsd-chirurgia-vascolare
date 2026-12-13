@@ -9,3 +9,6 @@ packaging/windows/build/
 packaging/windows/dist/
 .claude/
 .superpowers/
+
+# Contatore degli ID creato dall'app nella cartella dati
+.id-sequences.sqlite3

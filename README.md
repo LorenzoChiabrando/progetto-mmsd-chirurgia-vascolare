@@ -25,8 +25,8 @@ program unpacks itself.
 If Windows SmartScreen shows "Windows protected your PC", click **More info → Run anyway**:
 the executable is not digitally signed.
 
-Your data is kept in `%APPDATA%\ScadenzarioCV\v2\dati` (logs in
-`%APPDATA%\ScadenzarioCV\v2\logs`). On the first start it is filled with the demo data;
+Your data is kept in `%APPDATA%\ScadenzarioCV\v3\dati` (logs in
+`%APPDATA%\ScadenzarioCV\v3\logs`). On the first start it is filled with the demo data;
 delete the `dati` folder to start again from the demo data. If you started an earlier
 version of the executable, its data stays in `%APPDATA%\ScadenzarioCV` and is not used:
 you can delete it.

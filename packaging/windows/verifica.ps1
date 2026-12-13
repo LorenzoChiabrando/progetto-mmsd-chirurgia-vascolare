@@ -22,8 +22,8 @@ for ($secondi = 0; $secondi -lt 60; $secondi++) {
     $finestra = Get-Process -ErrorAction SilentlyContinue |
         Where-Object { $_.MainWindowTitle -like "MMSD CV*" -and $_.Path -like "*ScadenzarioCV*" }
     if ($finestra) {
-        if (Test-Path (Join-Path $utente "ScadenzarioCV\v2\dati\scadenzario")) {
-            Write-Output "OK: finestra aperta in ${secondi}s, dati demo creati in %APPDATA%\ScadenzarioCV\v2"
+        if (Test-Path (Join-Path $utente "ScadenzarioCV\v3\dati\scadenzario")) {
+            Write-Output "OK: finestra aperta in ${secondi}s, dati demo creati in %APPDATA%\ScadenzarioCV\v3"
             $esito = 0
         } else {
             Write-Output "KO: finestra aperta ma dati demo non creati"
